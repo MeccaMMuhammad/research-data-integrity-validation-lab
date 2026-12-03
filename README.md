@@ -66,6 +66,15 @@ python3 -m unittest discover -s tests -v
 
 ## Documentation
 
+Start with the [documentation home](docs/index.md), organized using the Diátaxis framework:
+
+- [Tutorial: Run your first validation](docs/tutorials/first-validation.md)
+- [How-to: Generate reports](docs/how-to/generate-reports.md)
+- [How-to: Verify input integrity](docs/how-to/verify-input.md)
+- [Reference: Validation rules and outputs](docs/reference/validation-rules.md)
+- [Explanation: Data quality and reproducibility](docs/explanation/data-integrity.md)
+
+Additional project evidence:
 
 - [Validation Work Instruction](docs/validation_work_instruction.md)
 - [QA/UAT Test Evidence](docs/validation_test_evidence.md)
