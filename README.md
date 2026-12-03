@@ -32,8 +32,10 @@ Verified results:
 - 6 validation findings identified
 - 11 automated tests passed
   - 3 output verification tests
-  - 7 boundary helper tests
-  - 1 production workflow integration test
+  - 7 standalone boundary-helper tests (not direct production-function tests)
+  - 1 production workflow integration test (executes both scripts)
+
+These tests cover specific observed behaviors; they are not exhaustive verification or formal GxP validation. See the [test coverage reference](docs/reference/validation-rules.md#test-coverage) and [QA/UAT evidence](docs/validation_test_evidence.md).
 
 ## How to Run
 1. Open Ubuntu.
