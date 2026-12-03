@@ -32,9 +32,9 @@
 ## Automated Test Coverage
 
 Eleven automated tests passed:
-- 3 output verification tests
-- 7 assay boundary helper tests
-- 1 production workflow integration test
+- 3 output verification tests of the supplied dataset and generated report
+- 7 standalone assay boundary helper tests (not tests of the production functions)
+- 1 production workflow integration test that runs both scripts against a temporary dataset
 
 The integration test executes both production
 scripts using a separate temporary dataset.
@@ -45,8 +45,11 @@ including NaN and infinity.
 
 The original dataset remains unchanged.
 
-These tests demonstrate educational software
-verification, not formal GxP validation.
+The integration test checks a defined set of synthetic scenarios; it does not exhaustively test all input schemas, failure paths, or operating environments.
+
+These tests demonstrate educational software verification, not formal GxP validation.
+
+For step-by-step execution, see the [work instruction](validation_work_instruction.md). For detailed rule definitions and limitations, see the [validation reference](reference/validation-rules.md).
 
 
 ## Conclusion
