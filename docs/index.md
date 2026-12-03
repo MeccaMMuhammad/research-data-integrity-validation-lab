@@ -31,8 +31,12 @@ Understand the reasoning behind the approach.
 
 ## Additional project documents
 
-- [SOP-style work instruction](validation_work_instruction.md)
-- [QA/UAT evidence matrix](validation_test_evidence.md)
+- [SOP-style work instruction](validation_work_instruction.md) — one end-to-end procedure, with direct links to the task guide, rule reference, and QA/UAT evidence.
+- [QA/UAT evidence matrix](validation_test_evidence.md) — recorded expected and actual results, with test coverage qualifications.
 - [Project README](../README.md)
+
+## Verification scope
+
+The supplied synthetic dataset produces six reported findings, and the current suite has 11 passing automated tests: three tests of existing data and report outputs, seven tests of a standalone boundary-check helper, and one integration test that runs both production scripts against a temporary dataset. These results do **not** constitute exhaustive verification or formal GxP validation. See [Validation rules and test coverage](reference/validation-rules.md#test-coverage) for details.
 
 > This is an independent portfolio project, not official Canonical or Ubuntu documentation. The data is synthetic, and the software is not a validated GxP system.
