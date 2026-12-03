@@ -9,6 +9,8 @@
 
 ## Validation Test Matrix
 
+This matrix records the observed behavior of the supplied synthetic dataset and output files. TC-01 through TC-06 describe expected data-quality findings; they are **not** six separate `unittest` test methods. Automated test coverage is described below.
+
 | Test ID | Test Case | Expected | Actual | Status |
 |---|---|---|---|---|
 | TC-01 | Duplicate ID | S003 | S003 | PASS |
@@ -39,9 +41,11 @@ Eleven automated tests passed:
 The integration test executes both production
 scripts using a separate temporary dataset.
 
-It checks duplicate identifiers, missing values,
-invalid dates, and out-of-range assay results,
-including NaN and infinity.
+The integration fixture includes a repeated ID, a missing value,
+an invalid date, and invalid assay inputs including NaN and infinity.
+The integration test **asserts** that six exception rows are produced
+and that the invalid-assay sample IDs are `A02`, `A03`, and `A05`.
+It does not separately assert every other exception category.
 
 The original dataset remains unchanged.
 
