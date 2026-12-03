@@ -1,0 +1,16 @@
+test_above_upper_boundary (test_assay_boundaries.TestAssayBoundaries.test_above_upper_boundary) ... ok
+test_below_lower_boundary (test_assay_boundaries.TestAssayBoundaries.test_below_lower_boundary) ... ok
+test_lower_boundary (test_assay_boundaries.TestAssayBoundaries.test_lower_boundary) ... ok
+test_missing_value (test_assay_boundaries.TestAssayBoundaries.test_missing_value) ... ok
+test_non_finite_value (test_assay_boundaries.TestAssayBoundaries.test_non_finite_value) ... ok
+test_non_numeric_value (test_assay_boundaries.TestAssayBoundaries.test_non_numeric_value) ... ok
+test_upper_boundary (test_assay_boundaries.TestAssayBoundaries.test_upper_boundary) ... ok
+test_production_workflow (test_integration.TestIntegration.test_production_workflow) ... ok
+test_dataset_record_count (test_validation.TestResearchValidation.test_dataset_record_count) ... ok
+test_exception_report_count (test_validation.TestResearchValidation.test_exception_report_count) ... ok
+test_expected_sample_ids (test_validation.TestResearchValidation.test_expected_sample_ids) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.212s
+
+OK

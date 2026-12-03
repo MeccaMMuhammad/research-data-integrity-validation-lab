@@ -1,0 +1,58 @@
+
+# Research Data Validation - Test Evidence
+
+## Test Environment
+- OS: Ubuntu Linux on WSL 2
+- Language: Python 3
+- Dataset: Synthetic laboratory records
+- Records reviewed: 12
+
+## Validation Test Matrix
+
+| Test ID | Test Case | Expected | Actual | Status |
+|---|---|---|---|---|
+| TC-01 | Duplicate ID | S003 | S003 | PASS |
+| TC-02 | Missing date | S008 | S008 | PASS |
+| TC-03 | Missing review | S010 | S010 | PASS |
+| TC-04 | Invalid date | S011 | S011 | PASS |
+| TC-05 | Negative assay | S009 | S009 | PASS |
+| TC-06 | High assay | S012 | S012 | PASS |
+| TC-07 | Record count | 12 | 12 | PASS |
+| TC-08 | Exception count | 6 | 6 | PASS |
+| TC-09 | Automated tests | 11 pass | 11 pass | PASS |
+| TC-10 | SHA-256 check | OK | OK | PASS |
+
+## Issues Resolved
+- Python indentation error in assay validation
+- Missing exceptions due to loop indentation
+- File opened without write permission mode
+- Missing parenthesis in exception generator
+- Test syntax and indentation errors
+
+## Automated Test Coverage
+
+Eleven automated tests passed:
+- 3 output verification tests
+- 7 assay boundary helper tests
+- 1 production workflow integration test
+
+The integration test executes both production
+scripts using a separate temporary dataset.
+
+It checks duplicate identifiers, missing values,
+invalid dates, and out-of-range assay results,
+including NaN and infinity.
+
+The original dataset remains unchanged.
+
+These tests demonstrate educational software
+verification, not formal GxP validation.
+
+
+## Conclusion^
+All listed checks produced the expected results
+using the synthetic research dataset.
+
+These checks demonstrate educational QA/UAT
+techniques. They do not establish formal
+GxP validation or regulatory compliance.

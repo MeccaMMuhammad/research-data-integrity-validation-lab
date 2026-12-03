@@ -1,0 +1,13 @@
+sample_id,study_id,collection_date,assay_value,review_status
+S001,STUDY-A,2026-11-01,5.2,Approved
+S002,STUDY-A,2026-11-02,7.1,Approved
+S003,STUDY-A,2026-11-03,4.8,Pending
+S004,STUDY-B,2026-11-04,6.3,Approved
+S005,STUDY-B,2026-11-05,8.4,Approved
+S006,STUDY-B,2026-11-06,3.9,Pending
+S003,STUDY-A,2026-11-07,5.5,Approved
+S008,STUDY-C,,4.2,Pending
+S009,STUDY-C,2026-11-09,-2.5,Approved
+S010,STUDY-C,2026-11-10,5.8,
+S011,STUDY-D,invalid-date,6.1,Pending
+S012,STUDY-D,2026-11-12,120.0,Approved  

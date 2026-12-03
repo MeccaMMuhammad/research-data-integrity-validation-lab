@@ -1,0 +1,8 @@
+RESEARCH DATA VALIDATION REPORT
+--------------------------------
+Records reviewed: 12
+Duplicate occurrences: 1
+Missing values: 2
+Invalid dates: 1
+Invalid assay values: 2
+Total findings: 6

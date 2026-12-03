@@ -1,0 +1,7 @@
+sample_id,validation_category,finding
+S003,Duplicate ID,Repeated sample identifier
+S008,Missing Data,Missing value in collection_date
+S010,Missing Data,Missing value in review_status
+S009,Invalid Assay,Assay value outside 0-100 range
+S011,Invalid Date,Invalid collection date
+S012,Invalid Assay,Assay value outside 0-100 range
