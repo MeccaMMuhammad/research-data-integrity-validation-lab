@@ -49,7 +49,7 @@ These tests demonstrate educational software
 verification, not formal GxP validation.
 
 
-## Conclusion^
+## Conclusion
 All listed checks produced the expected results
 using the synthetic research dataset.
 
