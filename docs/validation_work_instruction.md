@@ -36,7 +36,7 @@ cat reports/validation_exceptions.csv
 ## 5. Expected Results
 - 12 sample records reviewed
 - 6 validation findings identified
-- 3 automated tests passed
+- 11 automated tests passed (3 output verification, 7 boundary helper, 1 integration)
 
 ## 6. Exception Handling
 Flag invalid records for investigation.
